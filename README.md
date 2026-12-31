@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)"
       srcset="https://cdn.brand.illinois.edu/wordmarks/primary/orange-and-white.svg">
-    <img width="220"
+    <img width="180"
       src="https://cdn.brand.illinois.edu/wordmarks/primary/orange-and-blue.svg"
       alt="Illinois">
   </picture>
